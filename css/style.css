@@ -1,0 +1,649 @@
+/*
+1.Posicionamiento
+2.Modelo de caja( Box Model)
+3.Tipografias
+4.Visual
+5.Otros
+*/
+
+/*Variables*/
+:root {
+    --bitcoin-orange: #f7931a;
+    --soft-orange: #ffe9d5;
+    --secondary-blue: #1a9af7;
+    --soft-blue: #e7f5ff;
+    --warm-black: #282623;
+    --black: #201e1c;
+    --grey: #bababa;
+    --off-white: #faf8f7;
+    --just-white: #fff;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "poppins", sans-serif;
+}
+
+header {
+    position: relative;
+    font-display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    min-width: 320px;
+    height: 530px;
+    text-align: center;
+    background: linear-gradient(232deg, #201e1c, #f7931a);
+}
+
+header img {
+    width: 150px;
+    height: 24px;
+    margin-top: 60px;
+    align-self: center;
+}
+
+.header--title-container {
+   min-width: 288px;
+    max-width: 900px;
+    height: 218px;
+    margin-top: 40px;
+    text-align: center;
+    align-self: center;
+}
+
+.header--title-container h1 {
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 40px;
+    color: var(--just-white);
+}
+
+.header--title-container p {
+    margin-top: 25px;
+    font-size: 24px;
+    font-weight: 500px;
+    line-height: 27px;
+    color: var(--soft-orange);
+}
+
+.header--title-container .header--buttom {
+    position: absolute;
+    left: calc(50% - 125px);
+    top: 480px;
+    display: block;
+    margin-top: 35px;
+    padding: 15px;
+    background-color: var(--off-white);
+    /*sombra*/
+    box-shadow: 0px 4px 8px rgba(89, 73, 30, 0.16);
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--black);
+}
+
+.header--buttom span {
+    display: inline-block;
+    width: 13px;
+    height: 8px;
+    margin-left: 10px;
+    background-image: url(../img/down-arrow.svg);
+
+}
+
+main {
+    width: 100%;
+    height: auato;
+    background-color: var(--off-white);
+}
+
+.main-container {
+    width: 100%;
+    height: auto;
+    padding-top: 80px;
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+
+.main-container .backgroundImg {
+    background-image: url(..//img/Bitcoin.svg);
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.main-container h2 {
+    color: var(--black);
+    font-weight: bold;
+    font-size: 40px;
+    line-height: 40px;
+    margin-bottom: 30px;
+}
+
+.main-container p {
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #757575;
+}
+.main-tables-container{
+   display:flex;
+   gap: 30px;
+    overflow-x:scroll ;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+
+}
+.main-currency-table {
+    width: 70px;
+    min-width: 235px;
+    max-width: 500px;
+    height: 360px;
+    margin: 0 auto;
+    font-family: "Inter", sans-serif;
+    
+}
+
+.main-currency-table .currency-table--title {
+    margin-bottom: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 40px;
+    color: var(--bitcoin-orange);
+}
+
+.currency-table--container {
+    width: 90%;
+    min-width: 230px;
+    max-width: 300px;
+    height: 250px;
+    margin: 0 auto;
+}
+
+.currency-table--container table {
+    width: 100%;
+    height: 100%;
+}
+
+.currency-table--container td {
+    width: 50%;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 32px;
+    color: var(--grey);
+    background-color: var(--just-white);
+}
+
+.currency-table--container .table_top-left {
+    border-radius: 15px 0 0 0;
+}
+
+.currency-table--container .table_top-right {
+    border-radius: 0 15px 0 0;
+}
+
+.currency-table--container .table_buttom_left {
+    border-radius: 0 0 0 15px;
+}
+
+.currency-table--container .table_buttom-right {
+    border-radius: 0 0 15px 0;
+}
+
+.currency-table--container .table_right {
+    font-size: 24px;
+    font-weight: normal;
+    line-height: 28px;
+    color: #757575;
+}
+
+.currency-table--container .down {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin-left: 10px;
+    background-image: url(..//img/trending-down.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.currency-table--container .up {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin-left: 10px;
+    background-image: url(..//img/trending-up.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.currency-table--date {
+    width: 230px;
+    height: 40px;
+    margin: 0 auto;
+    padding: 8px;
+    margin-top: 15px;
+    background-color: var(--soft-orange);
+    border-radius: 8px;
+
+}
+
+.currency-table--date p {
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: 300;
+    color: var(--warm-black);
+}
+.main-currency-table-c {
+   
+    width: 70px;
+    min-width: 235px;
+    max-width: 500px;
+    height: 360px;
+    margin: 0 auto;
+    font-family: "Inter", sans-serif;
+}
+
+.main-currency-table-c .currency-table--title-c {
+  
+    margin-bottom: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 40px;
+    color:#7fbce7;
+}
+
+.currency-table--container-c {
+    width: 90%;
+    min-width: 230px;
+    max-width: 300px;
+    height: 250px;
+    margin: 0 auto;
+}
+
+.currency-table--container-c table {
+    width: 100%;
+    height: 100%;
+}
+
+.currency-table--container-c td {
+    width: 50%;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 32px;
+    color: var(--grey);
+    background-color: var(--just-white);
+}
+
+.currency-table--container-c .table_top-left-c {
+    border-radius: 15px 0 0 0;
+}
+
+.currency-table--container-c .table_top-right-c {
+    border-radius: 0 15px 0 0;
+}
+
+.currency-table--container-c .table_buttom_left-c {
+    border-radius: 0 0 0 15px;
+}
+
+.currency-table--container-c .table_buttom-right-c {
+    border-radius: 0 0 15px 0;
+}
+
+.currency-table--container-c .table_right-c {
+    font-size: 24px;
+    font-weight: normal;
+    line-height: 28px;
+    color: #757575;
+}
+
+
+
+.currency-table--date-c {
+    width: 230px;
+    height: 40px;
+    margin: 0 auto;
+    padding: 8px;
+    margin-top: 15px;
+    background-color: var(--secondary-blue);
+    border-radius: 8px;
+
+}
+
+.currency-table--date-c p {
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: 300;
+    color: var(--warm-black);
+}
+.currency-table--date-c span{
+    font-weight: bold;
+}
+
+
+
+
+.main-product-detail {
+    position: relative;
+    width: 100%;
+    min-width: 320px;
+    height: auto;
+    padding: 20px 10px;
+    background-color: var(--warm-black);
+}
+
+.main-product-detail .product-detail--batata-logo {
+    position: absolute;
+    background-image: url(..//img/batata.svg);
+    width: 40px;
+    height: 25px;
+    top: -10px;
+    left: calc(50% - 20px);
+}
+
+.product-detail--title {
+    width: 90%;
+    min-height: 288px;
+    height: auto;
+    margin: 0 auto;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.product-detail--title h2 {
+    margin-bottom: 20px;
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 40px;
+    color: var(--just-white);
+}
+
+.product-detail--title p {
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #808080;
+}
+
+
+.product-cards--container {
+    width: 90%;
+    min-width: 288px;
+    max-width: 400px;
+    height: 250px;
+    margin: 15px auto;
+    padding: 15px;
+    background-color: var(--black);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.16);
+}
+
+.product-cards--container .clock {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background-image: url(../img/clock.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 10px;
+}
+
+.product-cards--container .product--card-title {
+    color: var(--just-white);
+    font-size: 27px;
+    font-weight: bold;
+    line-height: 24px;
+    margin-bottom: 15px;
+}
+
+.product-cards--container .product--card-body {
+    color: #808080;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25px;
+}
+
+
+/*NUEVAS CARDS*/
+
+.product-cards--container .eye {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background-image: url(../img/eye.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 10px;
+}
+
+.product-cards--container .dollar {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background-image: url(../img/dollar-sign.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 10px;
+}
+
+.product-cards--container .check {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background-image: url(../img/check-circle.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 10px;
+}
+
+.Bitcoin-img-container {
+    width: 100%;
+    min-width: 320px;
+    height: 50vh;
+    background-image: url(..//img/bitcoinbaby.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+.Bitcoin-img-container h2 {
+    color: var(--just-white);
+    padding-top: 60px;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 25px;
+}
+
+.main-plans-container {
+    width: 100%;
+    min-width: 320px;
+    padding-bottom: 70px;
+    text-align: center;
+}
+
+.main-plans-container .plans--title {
+    width: 90%;
+    min-width: 288px;
+    height: auto;
+    margin: 0 auto;
+    margin-bottom: 50px;
+
+
+
+}
+
+.main-plans-container .plans--title h2 {
+    color: var(--black);
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 26px;
+    padding-top: 50px;
+
+}
+
+.main-plans-container .plans--title p {
+    color: #757575;
+    padding-top: 30px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+
+}
+
+.plans-container--slider {
+    display: flex;
+    gap: 20px;
+    height: 316px;
+    overflow-x:scroll ;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+}
+
+.plans-container-card {
+    position: relative;
+    width: 70%;
+    min-width: 230px;
+    max-width: 300px;
+    height: 250px;
+    margin: 50px 30px;
+    padding: 0 15px;
+    background-color: var(--just-white);
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(89, 73, 30, 0.16);
+
+}
+
+.Recomendado {
+    position: absolute;
+    width: 120px;
+    height: 31px;
+    font-size: 12px;
+    padding: 6px;
+    background-color: var(--bitcoin-orange);
+    color: var(--just-white);
+    border-radius: 8px;
+    top: -15px;
+    left: calc(50% - 60px);
+
+}
+
+.plan-card-title {
+    color: black;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+    padding-top: 30px;
+
+
+}
+
+.plan-card-price {
+    padding: 5px 0;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 53px;
+    color: black;
+
+}
+
+.plan-card-price span {
+    position: absolute;
+    font-size: 12px;
+    font-weight: 300px;
+    top: 40px;
+    left: 76px;
+    color: var(--warm-black);
+}
+
+.plan-card-saving {
+    font-size: 12px;
+    color: #757575;
+}
+
+.plan-card-ca {
+    width: 150px;
+    height: 48px;
+    margin-top: 20px;
+    background-color: #faf8f7;
+    border: 2px solid var(--bitcoin-orange);
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 18px;
+    color: var(--black);
+
+}
+
+.plan-card-ca span {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-image: url(../img/orange-right-arrow.svg);
+    vertical-align: text-bottom;
+}
+
+.plan-card-ca:hover {
+    background-color: var(--grey);
+    color: #fff;
+    border: none;
+
+}
+
+.plan-card-price span:hover {
+    color: var(--bitcoin-orange);
+    font-size: 20px;
+
+}
+footer {
+    display: flex;
+    width: 100%;
+    height: 150px;
+    background-color: var(--bitcoin-orange);
+}
+
+footer section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+
+footer .left ul {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+    list-style: none;
+}
+
+.left li {
+    margin: 10px 0;
+}
+
+.left a {
+    text-decoration: none;
+    color: var(--just-white);
+}
